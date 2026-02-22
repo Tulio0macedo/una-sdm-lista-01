@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlcep>
+  <cep>32421-270</cep>
+  <logradouro>Rua Imperial</logradouro>
+  <complemento></complemento>
+  <unidade></unidade>
+  <bairro>Palmeiras (Parque Durval de Barros)</bairro>
+  <localidade>Ibirité</localidade>
+  <uf>MG</uf>
+  <estado>Minas Gerais</estado>
+  <regiao>Sudeste</regiao>
+  <ibge>3129806</ibge>
+  <gia></gia>
+  <ddd>31</ddd>
+  <siafi>4595</siafi>
+</xmlcep>
